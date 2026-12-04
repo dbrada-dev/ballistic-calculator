@@ -12,8 +12,10 @@ A lightweight, Java-based desktop application that calculates and visualizes pro
 
 Before you begin, ensure you have the following installed on your system:
 
-* **Java Development Kit (JDK) 22** or higher.
+* **Java Development Kit (JDK) 25 JavaFX** or higher.
     * Verify your installation: `java --version`
+    * For nix: nix-shell -p '(zulu25.override { enableJavaFX = true; })'
+    * For anything else the official one will do
 * **Apache Maven** (Version 4.x.x or higher recommended).
     * Verify your installation: `mvn --version`
 
